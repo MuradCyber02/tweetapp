@@ -1,0 +1,419 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+/* Ümumi tweet səhifəsi */
+.listtweet-page h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Tweet kartı */
+.tweet-card {
+    background-color: #fff;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: border 0.3s, transform 0.2s;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Hover zamanı işıqlı effekt */
+.tweet-card:hover {
+    border: 2px solid #00bcd4;
+    transform: scale(1.01);
+    box-shadow: 0 0 10px #00bcd4;
+}
+
+/* Nickname hissəsi */
+.tweet-nickname {
+    font-weight: 600;          /* bir az daha yüngül */
+    font-size: 14px;           /* ölçünü kiçildirik */
+    color: #0077b6;
+    background-color: #e0f7fa;
+    padding: 6px 12px;         /* paddingi kiçildirik */
+    border-radius: 16px;       /* radiusu azca kiçildir */
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+
+/* Nickname hover */
+.tweet-card:hover .tweet-nickname {
+    background-color: #b2ebf2;
+}
+
+/* Mesaj hissəsi (gizli vəziyyətdə) */
+.tweet-message {
+    font-size: 16px;
+    color: #333;
+    margin-top: 20px;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.5s ease, max-height 0.5s ease;
+}
+
+/* Kart genişləndikdə */
+.tweet-card.expanded .tweet-message {
+    opacity: 1;
+    max-height: 500px; /* kifayət qədər yer */
+}
+
+/* ==== AddTweetByForm - Professional UI ==== */
+
+body {
+    background: #f4f6f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1d1d1d;
+}
+
+/* Form Page Container */
+.addtweet-form-page {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.6s ease;
+}
+
+/* Title */
+.addtweet-form-page h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 25px;
+}
+
+/* Django Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form input[type="text"],
+form textarea,
+form input[type="email"],
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ced4da;
+    border-radius: 10px;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #457b9d;
+    box-shadow: 0 0 0 4px rgba(69, 123, 157, 0.1);
+    outline: none;
+}
+
+/* Submit Button */
+form button[type="submit"] {
+    background: linear-gradient(to right, #457b9d, #1d3557);
+    color: #fff;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button[type="submit"]:hover {
+    background: linear-gradient(to right, #1d3557, #457b9d);
+    transform: scale(1.03);
+}
+
+/* Error Message Styling */
+ul.errorlist {
+    padding: 0;
+    margin: 0 0 8px;
+    list-style: none;
+    color: #e63946;
+    font-size: 14px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= NAVBAR STYLING ================= */
+
+.navbar {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  padding: 0.75rem 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffd54f;
+  text-decoration: none;
+}
+
+/* NAV LINKS */
+.navbar-nav .nav-link {
+  color: #f0f0f0;
+  font-size: 1rem;
+  margin-right: 1rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffeb3b;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.navbar-nav .nav-link.active {
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid #ffeb3b;
+}
+
+/* LOGOUT BUTTON STYLE */
+.navbar form.d-flex {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar form.d-flex button {
+  background: none;
+  border: none;
+  color: #f0f0f0;
+  font-size: 1rem;
+  margin-right: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 12px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar form.d-flex button:hover {
+  color: #ff9800;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+/* TOGGLER BUTTON FOR MOBILE */
+.navbar-toggler {
+  background-color: #fff;
+  border: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    color: #fff;
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #00f2ff;
+}
+
+.welcome-msg {
+    font-size: 18px;
+    color: #aefeff;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #fff;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #00f2ff;
+    outline: none;
+}
+
+.input-box label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #ccc;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -20px;
+    color: #00f2ff;
+    font-size: 14px;
+}
+
+.bar {
+    position: relative;
+    display: block;
+    width: 100%;
+}
+
+.bar::before {
+    content: "";
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    position: absolute;
+    background: #00f2ff;
+    transition: 0.4s ease;
+}
+
+.input-box input:focus ~ .bar::before {
+    width: 100%;
+}
+
+.glow-btn {
+    background: linear-gradient(90deg, #00f2ff, #2dff8d);
+    border: none;
+    color: #000;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00f2ff, 0 0 25px #2dff8d;
+    transition: 0.4s ease;
+    width: 100%;
+}
+
+.glow-btn:hover {
+    background: linear-gradient(90deg, #2dff8d, #00f2ff);
+    box-shadow: 0 0 25px #00f2ff, 0 0 35px #2dff8d;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+}
+
+.login-box {
+    background: white;
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #2a5298;
+}
+
+.input-box {
+    position: relative;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.input-box label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #999;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -20px;
+    font-size: 12px;
+    color: #2a5298;
+}
+
+.glow-btn {
+    background: #2a5298;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.glow-btn:hover {
+    background: #1e3c72;
+    box-shadow: 0 0 10px #2a5298;
+}
